@@ -319,5 +319,11 @@ jobs:
         run: |
           uv export --directory apps/api --locked --format requirements-txt \
             --no-emit-project --all-groups --quiet -o "$RUNNER_TEMP/requirements.txt"
+          # orjson 3.13.0 (the latest release) has four advisories from 2026-12 with no fixed
+          # version on PyPI. It comes in only through langsmith and langgraph-sdk; site_api never
+          # calls it, LangSmith tracing is off (traces go to Langfuse) and the LangGraph server
+          # client is unused. Drop these ignores as soon as a fixed orjson is released.
           uv run --directory apps/api --locked pip-audit -r "$RUNNER_TEMP/requirements.txt" \
-            --disable-pip --require-hashes --strict --progress-spinner off
+            --disable-pip --require-hashes --strict --progress-spinner off \
+            --ignore-vuln PYSEC-2026-4403 --ignore-vuln PYSEC-2026-4404 \
+            --ignore-vuln PYSEC-2026-4405 --ignore-vuln PYSEC-2026-4406
