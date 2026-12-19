@@ -15,7 +15,7 @@ SOURCE_ITEM: dict[str, object] = {
     "chunk_id": "cv:brainrocket:3",
     "score": 0.83,
     "source_type": "cv",
-    "title": "BrainRocket — Senior Markup Developer",
+    "title": "BrainRocket — Frontend Developer | UI Engineer",
     "section": "Key stories",
     "url": "/cv#brainrocket",
     "snippet": "Traced a homepage performance problem to CSS masks…",

@@ -178,7 +178,9 @@ describe('Chat', () => {
       await screen.findByRole('button', { name: 'Copy' });
 
       const announced = liveRegion()?.textContent ?? '';
-      expect(announced.startsWith('Elio: At BrainRocket, Ivan works')).toBe(true);
+      expect(
+        announced.startsWith('Elio: From Nov 2024 to Dec 2026 Ivan worked at BrainRocket'),
+      ).toBe(true);
       expect(announced).not.toContain('**');
       expect(BRAINROCKET_ANSWER).toContain('**');
     });

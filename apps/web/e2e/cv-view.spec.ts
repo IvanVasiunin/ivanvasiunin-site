@@ -7,12 +7,14 @@ import type { Page } from '@playwright/test';
 const switchGroup = (page: Page) => page.getByRole('group', { name: 'CV view' });
 const option = (page: Page, name: 'Brief' | 'Full') =>
   switchGroup(page).getByRole('button', { name, exact: true });
-// A Full-only sentence (job body) and a Brief-only bullet (job frontmatter) from the current job
-// (Brave Brains).
+// A Full-only sentence (job body) and a Brief-only bullet (job frontmatter) from the most recent
+// job (BrainRocket).
 const fullText = (page: Page) =>
-  page.getByText('Implement complex interfaces from designs', { exact: false });
+  page.getByText('Implemented complex interfaces from designs', { exact: false });
 const briefText = (page: Page) =>
-  page.getByText('I build and review UI for large-scale iGaming platforms', { exact: false });
+  page.getByText('Built and reviewed production UI for large-scale iGaming platforms', {
+    exact: false,
+  });
 
 test.describe('with JS', () => {
   test('shows the Full view by default, with Full pressed', async ({ page }) => {

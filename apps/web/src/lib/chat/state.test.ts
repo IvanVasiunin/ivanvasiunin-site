@@ -17,7 +17,7 @@ const SOURCE: SourceItem = {
   chunk_id: 'cv:brainrocket:3',
   score: 0.83,
   source_type: 'cv',
-  title: 'BrainRocket — Senior Markup Developer',
+  title: 'BrainRocket — Frontend Developer | UI Engineer',
   section: 'Highlights',
   url: '/cv#brainrocket',
   snippet: 'Traced a homepage performance problem to CSS masks…',

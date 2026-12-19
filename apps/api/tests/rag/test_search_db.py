@@ -32,7 +32,7 @@ DIMENSIONS = 1536
 CORPUS = [
     (
         "cv:brainrocket:0",
-        "BrainRocket — Senior Markup Developer",
+        "BrainRocket — Frontend Developer | UI Engineer",
         "I build UI for iGaming platforms with semantic HTML, SCSS and BEM.",
         None,
         0,

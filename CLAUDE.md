@@ -1,6 +1,6 @@
 # ivanvasiunin.com — personal site
 
-Personal site of Ivan Vasiunin (Senior Markup Developer moving into AI Engineering).
+Personal site of Ivan Vasiunin (Frontend Developer and UI Engineer moving into AI Engineering).
 
 **Two modes:**
 - **AI mode** (`/`): a RAG assistant named **Elio** that answers questions about Ivan, with streaming answers, a knowledge map of everything Elio can read (desktop, ADR-0012) and an "Under the hood" panel;

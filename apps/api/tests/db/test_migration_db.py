@@ -91,7 +91,7 @@ def insert_chunk(connection: Connection, **overrides: object) -> None:
     """Insert one valid chunk, with any column overridden. Parameterized SQL only."""
     row: dict[str, object] = {
         "id": "cv:brainrocket:1",
-        "content": "Mentored a trainee to Junior level and onboarded three developers.",
+        "content": "Onboarded and mentored new developers; mentored trainees to Junior level.",
         "embedding": EMBEDDING,
         "source_type": "cv",
         "category": "experience",
