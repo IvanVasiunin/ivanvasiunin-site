@@ -58,7 +58,7 @@ const SOURCES: SourceItem[] = [
     chunk_id: 'cv:brainrocket:2',
     score: 0.83,
     source_type: 'cv',
-    title: 'BrainRocket — Senior Markup Developer',
+    title: 'BrainRocket — Frontend Developer | UI Engineer',
     section: 'Key stories',
     url: '/cv#brainrocket',
     snippet: 'Traced a homepage performance problem to CSS masks…',
@@ -135,7 +135,7 @@ describe('UnderTheHood', () => {
     expect(step('Retrieval').querySelector('.under-the-hood__score')?.textContent).toBe(
       'Relevance 0.83',
     );
-    expect(retrieval.getByText('BrainRocket — Senior Markup Developer')).toBeTruthy();
+    expect(retrieval.getByText('BrainRocket — Frontend Developer | UI Engineer')).toBeTruthy();
     expect(retrieval.getByText('Experience notes')).toBeTruthy();
     expect(retrieval.getByText('Led the move to a shared component library…')).toBeTruthy();
     const meters = step('Retrieval').querySelectorAll<HTMLElement>('.under-the-hood__meter');

@@ -135,7 +135,7 @@ def test_two_chunks_are_too_few_for_a_map(map_settings: Settings, tmp_path: Path
 
 
 def test_points_json_carries_titles_and_concepts_never_text() -> None:
-    text = "Senior Markup Developer at BrainRocket: Angular, SCSS. A private sentence."
+    text = "Frontend Developer | UI Engineer at BrainRocket: Angular, SCSS. A private sentence."
     placed = [
         PointRow("cv:brainrocket:3", "cv", "BrainRocket", [0.1], 0.123456, 0.987654, text),
         PointRow("about:dog:0", "personal", "Monty", [0.2], None, None, "Monty is a corgi."),

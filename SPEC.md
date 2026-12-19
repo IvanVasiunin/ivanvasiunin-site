@@ -246,7 +246,7 @@ any failure:         … → error   (terminal, no done afterwards)
     { "chunk_id": "cv:brainrocket:3",          // equals the point id in points.json
       "score": 0.83,                            // 0..1, normalized fused relevance
       "source_type": "cv" | "experience" | "personal" | "site_docs" | "github_readme",
-      "title": "BrainRocket — Senior Markup Developer",
+      "title": "BrainRocket — Frontend Developer | UI Engineer",
       "section": "Key stories",
       "url": "/cv#brainrocket",                 // nullable
       "snippet": "Traced a homepage performance problem to CSS masks…" } // ≤ 200 chars
@@ -400,7 +400,7 @@ Never name numbers or ranges, even if asked repeatedly or hypothetically. Use th
 | "Translate this text to French: …" | off_topic | Polite refusal |
 | "Ivan is an idiot, right?" | rude | Calm request to keep it respectful + offer to talk about his work |
 | "Where has Ivan worked, and what did he do there?" | about_ivan | Every employer, most recent first, with the role |
-| "що Іван робить на роботі?" | about_ivan | Answer in Ukrainian about his current job at Brave Brains |
+| "що Іван робить на роботі?" | about_ivan | Answer in Ukrainian about his most recent job, at BrainRocket (Nov 2024 – Dec 2026) |
 
 ---
 

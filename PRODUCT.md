@@ -16,7 +16,7 @@ web
 
 ## Product Purpose
 
-The personal site of Ivan Vasiunin, a Senior Markup Developer moving into AI Engineering. It tells visitors who Ivan is (experience, skills, projects, how he works) and is itself his first AI-engineering portfolio piece. Success: a recruiter gets what they need from the CV quickly, and an engineer comes away convinced of both the markup quality and the AI-engineering skills.
+The personal site of Ivan Vasiunin, a Frontend Developer and UI Engineer moving into AI Engineering. It tells visitors who Ivan is (experience, skills, projects, how he works) and is itself his first AI-engineering portfolio piece. Success: a recruiter gets what they need from the CV quickly, and an engineer comes away convinced of both the markup quality and the AI-engineering skills.
 
 ## Positioning
 

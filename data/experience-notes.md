@@ -8,9 +8,9 @@ source: experience-notes.md
 
 ## Summary
 
-Ivan Vasiunin is a Senior Markup Developer with nearly 10 years of commercial experience building web applications and user interfaces for international products — from marketing websites and landing pages to large-scale product platforms. His core expertise is HTML, CSS/SCSS and JavaScript, responsive layouts, reusable UI components and frontend performance.
+Ivan Vasiunin is a Frontend Developer and UI Engineer with nearly 10 years of commercial experience building web applications and user interfaces for international products — from marketing websites and landing pages to large-scale product platforms. His core expertise is HTML, CSS/SCSS and JavaScript, responsive layouts, reusable UI components and frontend performance.
 
-In his current role at Brave Brains he works on iGaming platforms and does more than feature development: he reviews code, mentors and onboards developers, investigates complex UI and performance issues, and helps improve UI quality and development workflows. He enjoys solving complex UI challenges and sharing knowledge with teammates.
+His most recent job was Frontend Developer and UI Engineer at BrainRocket (Nov 2024 – Dec 2026), where he worked on iGaming platforms and did more than feature development: he reviewed code, onboarded and mentored newcomers, investigated complex UI and performance issues, worked on releases and helped improve UI quality and development workflows. He enjoys solving complex UI challenges and sharing knowledge with teammates.
 
 Ivan is growing in AI Engineering alongside his frontend work. He has completed a full AI Engineer training course, and this website is his first AI project.
 
@@ -18,14 +18,11 @@ Ivan is growing in AI Engineering alongside his frontend work. He has completed 
 
 **Top skills:** HTML, CSS, JavaScript, performance tuning, mentoring.
 
-**Job title.** His official title at Brave Brains is Senior Markup Developer | UI Engineering. In his CV he presents himself as a Senior Frontend Developer who is growing in AI Engineering, because "frontend developer" describes his overall profile more clearly to recruiters.
-
 ## Career at a glance
 
 Ivan's jobs, most recent first:
 
-- **Brave Brains** — Senior Markup Developer | UI Engineering (Oct 2025 – present, full-time, Valencia, Spain): user interfaces for iGaming platforms; frontend performance, the most complex UI tasks, code review, mentoring and onboarding.
-- **BrainRocket** — Markup Developer, promoted from Middle to Senior (Nov 2024 – Oct 2025, full-time, Limassol, Cyprus): user interfaces for iGaming platforms; code review, performance reviews, mentoring.
+- **BrainRocket** — Frontend Developer | UI Engineer, promoted from Middle to Senior (Nov 2024 – Dec 2026, full-time, Limassol, Cyprus – Valencia, Spain; his most recent job): user interfaces for iGaming platforms; frontend performance, the most complex UI tasks, code review, releases, onboarding and mentoring.
 - **University of educational medicine** — Frontend Developer (Jan 2024 – Oct 2024, part-time): landing pages for events and React components for a teachers' dashboard.
 - **Liketelecom** — Frontend Developer (Jun 2016 – Oct 2024, his main full-time job): landing pages, scripts that automated technical support, and NumbersValidator, combined with technical support and operations.
 - **Own websites** — Webmaster (Sep 2019 – Mar 2022, alongside his main job): two WordPress information websites with a small team of copywriters.
@@ -41,69 +38,38 @@ Ivan's jobs, most recent first:
 
 ---
 
-## Senior Markup Developer | UI Engineering — Brave Brains (Oct 2025 – present, Valencia, Spain)
-
-### Product
-iGaming platforms: large-scale consumer web products for international markets, across several projects and brands.
-
-### Focus of the role
-At Brave Brains Ivan works as a Senior from day one. Compared with his previous job, the focus is more on frontend performance, mentoring and the most complex UI tasks: analyzing architecture, reviewing code, catching problems before they reach production, proposing improvements and influencing the quality of the whole team's work.
-
-### Team and role
-- A cross-functional team of developers, QA engineers, a product owner and a team lead. The team works closely with the project manager, product delivery manager, designers and delivery manager.
-- Reports to his team lead and also communicates with the engineering manager.
-- **Acting team lead.** For several weeks he stood in for his team lead and managed the team during the lead's absence. During that time the team shipped several important releases.
-- The go-to person on the team for markup, CSS/SCSS, UI, components and UI-architecture questions.
-- Works inside a component-based frontend architecture and understands how the UI is assembled from reusable parts. He works within established patterns and architectural constraints, finds places to improve them and explains to other developers how to use existing solutions correctly.
-- Works across several projects and brands: switches quickly between requirements, gets up to speed in existing codebases, adapts solutions to each project's UI requirements and reuses existing components and templates.
-- Takes part in the full delivery cycle — design → implementation → QA → fixes → release — and communicates between frontend developers, QA engineers, content managers, designers and product people.
-
-### Stack and tools
-HTML, CSS, SCSS, BEM, JavaScript, TypeScript, Angular, Git / GitLab, Figma (daily), npm (some experience with Bun), linters run automatically as part of the project build. Uses Claude Code and other AI tools in daily work.
-
-Ivan's main strength is UI, markup, CSS and component implementation rather than application-level TypeScript/Angular logic. He works confidently with Angular components written in TypeScript: adding templates and containers, conditional rendering, loops, and editing TypeScript configs that control components such as sliders, image and video output.
-
-### Regular work
-- Implements interfaces from designs: semantic HTML, complex SCSS, responsive layouts.
-- Builds new reusable components and adapts existing ones to different requirements, avoiding duplication.
-- Thinks about maintainability: considers how a change to one component affects other parts of the project — not only whether one screen looks right, but how the solution lives in the shared system.
-- Maintains existing UI and fixes visual and functional issues.
-- Performs code reviews that look beyond "does it work": quality, maintainability, readability, reusability, HTML structure, SCSS, duplication, performance and alignment with the architecture.
-- Investigates complex UI issues: finds the root cause and, where needed, proposes a proper solution instead of a workaround.
-- Owns frontend performance in his area and proposes refactoring when he sees complex code, repeated solutions, technical debt or inefficient implementations.
-- Supports technical coordination and release readiness during critical product launches.
-
-### Key stories
-
-**Shipping urgent compliance releases as acting team lead**
-- *Situation:* while the team lead was on vacation and Ivan was acting as lead, several urgent releases were requested to meet regulatory requirements.
-- *Action:* he coordinated the team and the work.
-- *Result:* all features were delivered to production on time.
-
-### Proud of
-- **Onboarding three developers.** Over about three months he onboarded three developers who first worked in his team and later became a separate team. He helped them understand the architecture, the existing frontend, development approaches and internal processes so they could work independently faster.
-- **Low-bug code.** Writes code with very few bugs, which noticeably speeds up the development process.
-- **Proactive communication.** Talks with product owners, designers and QA before a problem becomes a ticket, so issues are prevented or fixed quickly.
-
-### Working with the team
-- Code review as a way to raise code quality across the team, not only to catch bugs.
-- Onboarding and mentoring through technical guidance, code reviews and knowledge sharing.
-- Contributes to better engineering standards, fewer production issues and higher development efficiency.
-
----
-
-## Markup Developer, Middle → Senior — BrainRocket (Nov 2024 – Oct 2025, Limassol, Cyprus)
+## Frontend Developer | UI Engineer — BrainRocket (Nov 2024 – Dec 2026, Limassol, Cyprus – Valencia, Spain)
 
 ### Product
 iGaming platforms: large-scale consumer web products for international markets, across several projects and brands.
 
 ### Growth in the role
-Ivan joined BrainRocket as a strong Middle Markup Developer and was promoted to Senior through the company's internal grade review: he completed practical tasks and answered technical questions from two more experienced colleagues, after which his grade was raised to Senior. His role grew from "receive a task, implement it, fix it" to also reviewing code, proposing improvements and owning performance in his area.
+Ivan joined BrainRocket as a strong Middle Frontend Developer and was promoted to Senior through the company's internal grade review: he completed practical tasks and answered technical questions from two more experienced colleagues, after which his grade was raised to Senior. His role grew from "receive a task, implement it, fix it" to analyzing architecture, reviewing code, catching problems before they reached production, proposing improvements, owning frontend performance in his area, mentoring and taking on the most complex UI tasks. He started in Limassol, Cyprus, and later worked from Valencia, Spain. His last month at BrainRocket was December 2026.
 
-### Team and stack
-- Team of about 10 people: developers, QA engineers, a product owner and a team lead.
-- HTML, CSS, SCSS, BEM, JavaScript, TypeScript, Angular, Git / GitLab, Figma.
-- Implemented interfaces from designs, built and adapted reusable components, reviewed code and investigated complex UI issues down to the root cause.
+### Team and role
+- A cross-functional team of developers, QA engineers, a product owner and a team lead. The team worked closely with the project manager, product delivery manager, designers and delivery manager.
+- Reported to his team lead and also communicated with the engineering manager.
+- **Acting team lead.** For several weeks he stood in for his team lead and managed the team during the lead's absence. During that time the team shipped several important releases.
+- The go-to person on the team for markup, CSS/SCSS, UI, components and UI-architecture questions.
+- Worked inside a component-based frontend architecture and understood how the UI is assembled from reusable parts. He worked within established patterns and architectural constraints, found places to improve them and explained to other developers how to use existing solutions correctly.
+- Worked across several projects and brands: switched quickly between requirements, got up to speed in existing codebases, adapted solutions to each project's UI requirements and reused existing components and templates.
+- Took part in the full delivery cycle — design → implementation → QA → fixes → release — and communicated between frontend developers, QA engineers, content managers, designers and product people.
+
+### Stack and tools
+HTML, CSS, SCSS, BEM, JavaScript, TypeScript, Angular, Git / GitLab, Figma (daily), npm (some experience with Bun), linters run automatically as part of the project build. Used Claude Code and other AI tools in daily work.
+
+Ivan's main strength is UI, markup, CSS and component implementation rather than application-level TypeScript/Angular logic. He worked confidently with Angular components written in TypeScript: adding templates and containers, conditional rendering, loops, and editing TypeScript configs that control components such as sliders, image and video output.
+
+### Regular work
+- Implemented interfaces from designs: semantic HTML, complex SCSS, responsive layouts.
+- Built new reusable components and adapted existing ones to different requirements, avoiding duplication.
+- Thought about maintainability: considered how a change to one component affects other parts of the project — not only whether one screen looks right, but how the solution lives in the shared system.
+- Maintained existing UI and fixed visual and functional issues.
+- Performed code reviews that looked beyond "does it work": quality, maintainability, readability, reusability, HTML structure, SCSS, duplication, performance and alignment with the architecture.
+- Investigated complex UI issues: found the root cause and, where needed, proposed a proper solution instead of a workaround.
+- Owned frontend performance in his area and proposed refactoring when he saw complex code, repeated solutions, technical debt or inefficient implementations.
+- Worked on releases through GitLab: merge requests, branch merges, release tags, staging and production deploys via CI.
+- Supported technical coordination and release readiness during critical product launches.
 
 ### Key stories
 
@@ -123,9 +89,21 @@ Ivan joined BrainRocket as a strong Middle Markup Developer and was promoted to 
   - minimized the use of masks and filters;
   - implemented fixes that reduce layout shift (CLS) during page load.
 
+**4. Shipping urgent compliance releases as acting team lead**
+- *Situation:* while the team lead was on vacation and Ivan was acting as lead, several urgent releases were requested to meet regulatory requirements.
+- *Action:* he coordinated the team and the work.
+- *Result:* all features were delivered to production on time.
+
 ### Proud of
-- **Mentoring a trainee to Junior.** Mentored a trainee throughout their development journey until they reached Junior Developer level.
+- **Onboarding and mentoring.** Onboarded and mentored newcomers, who formed separate teams; mentored trainees to Junior level. He helped newcomers understand the architecture, the existing frontend, development approaches and internal processes so they could work independently faster.
 - **Promotion to Senior** through the internal grade review.
+- **Low-bug code.** Wrote code with very few bugs, which noticeably sped up the development process.
+- **Proactive communication.** Talked with product owners, designers and QA before a problem became a ticket, so issues were prevented or fixed quickly.
+
+### Working with the team
+- Code review as a way to raise code quality across the team, not only to catch bugs.
+- Onboarding and mentoring through technical guidance, code reviews and knowledge sharing.
+- Contributed to better engineering standards, fewer production issues and higher development efficiency.
 
 ### What he learned
 - Deep knowledge of page markup and rendering: how a page is rendered, which CSS properties are cheap or expensive, what to replace and how all of it affects performance.

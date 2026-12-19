@@ -65,13 +65,13 @@ const SOURCES: readonly SourceItem[] = [
   },
 ];
 
-export const BRAINROCKET_ANSWER = `At BrainRocket, Ivan works as a Senior Markup Developer on large-scale iGaming platforms across several brands. He is the team's go-to person for markup, SCSS and UI architecture.
+export const BRAINROCKET_ANSWER = `From Nov 2024 to Dec 2026 Ivan worked at BrainRocket as a Frontend Developer and UI Engineer on large-scale iGaming platforms across several brands. He was the team's go-to person for markup, SCSS and UI architecture.
 
 A few highlights:
 
 - **Homepage performance.** He traced a poor Lighthouse result to CSS \`mask\` in buttons repeated across the page and rewrote the components without masks.
 - **Acting team lead.** For several weeks he led the team, which shipped several important releases on time.
-- **Mentoring.** He mentored a trainee to Junior level and onboarded three developers.
+- **Mentoring.** He onboarded and mentored newcomers, who formed separate teams, and mentored trainees to Junior level.
 
 More in the [CV](/cv#job-brainrocket).`;
 
